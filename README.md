@@ -14,11 +14,11 @@ x install jfrog-cli
 
 ## Code insight
 
-Total: **78,378** lines of code across **610** files in the top 5 languages.
+Total: **78,436** lines of code across **610** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 67,860 | 8,976 | 12,008 | 285 |
+| Go | 67,901 | 8,984 | 12,015 | 285 |
 | Json | 3,197 | 0 | 8 | 235 |
 | Sh | 2,188 | 308 | 386 | 29 |
 | Hcl | 1,694 | 240 | 384 | 39 |
@@ -43,26 +43,38 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.134.0` (2026-11-25)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 595 · **Forks**: 312 · **Open issues**: 1,122 · **Contributors**: 116
+- **Stars**: 595 · **Forks**: 312 · **Open issues**: 1,122 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 373 · **Merged PRs**: 1851 · **Open PRs**: 32 · **Closed issues**: 1090 · **Open issues**: 32 · **Commits**: 3239
+- **Releases**: 373 · **Merged PRs**: 1854 · **Open PRs**: 32 · **Closed issues**: 1090 · **Open issues**: 32 · **Commits**: 3242
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 11 | 10 | 1 | 3 | 10 |
-| last60d | 2026-10-01 | 10 | 22 | 13 | 3 | 7 | 24 |
-| 90d | 2026-09-01 | 12 | 37 | 19 | 3 | 10 | 42 |
-| last180d | 2026-06-03 | 27 | 135 | 30 | 9 | 17 | 139 |
-| 360d | 2025-12-05 | 48 | 281 | 32 | 34 | 32 | 277 |
-| last720d | 2024-12-10 | 79 | 472 | 32 | 100 | 32 | 542 |
+| 30d | 2026-11-01 | 5 | 13 | 11 | 1 | 3 | 12 |
+| last60d | 2026-10-02 | 10 | 24 | 14 | 3 | 6 | 26 |
+| 90d | 2026-09-02 | 12 | 37 | 19 | 3 | 9 | 44 |
+| last180d | 2026-06-04 | 26 | 135 | 30 | 9 | 17 | 141 |
+| 360d | 2025-12-06 | 48 | 284 | 32 | 34 | 32 | 279 |
+| last720d | 2024-12-11 | 79 | 475 | 32 | 99 | 32 | 545 |
+
+## Distribution status
+
+Reported by **92** distros on [repology.org](https://repology.org/project/jfrog-cli). **8** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.134.0` | ✅ latest |
+| Fedora rawhide | `2.134.0` | ✅ latest |
+| Nix unstable | `2.131.0` | ⚠️ outdated |
+| Alpine edge | `2.45.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.134.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +85,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T06:20:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T14:24:53Z._
