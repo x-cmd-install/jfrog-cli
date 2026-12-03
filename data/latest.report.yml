@@ -2,26 +2,26 @@ about:
   description: "JFrog CLI is a client that provides a simple interface that automates access to the JFrog products."
   license: Apache-2.0
   homepage: https://www.jfrog.com/confluence/display/CLI/JFrog+CLI
-  head: 50b2b7c
+  head: 1112774
   archived: false
-  latestVersion: "v2.135.0"
-  latestRelease: "v2.135.0"
+  latestVersion: "v2.136.0"
+  latestRelease: "v2.136.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T20:12:23Z
+  collectedAt: 2026-12-03T23:52:04Z
 timeline:
   created: 2015-08-18
-  lastCommit: 2026-12-02
-  lastVersion: 2026-12-02
-  lastRelease: 2026-12-02
+  lastCommit: 2026-12-03
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
   lastPrerelease: 
 popularity:
   star: 595
   watcher: 54
   fork: 313
-  release: 374
+  release: 375
   contributor: 117
-  pullRequest: 2437
-  issue: 1122
+  pullRequest: 2442
+  issue: 1123
 language:
   Go: 3259368
   Shell: 75211
@@ -32,63 +32,63 @@ language:
 totalBytes: 3350439
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 6
-    mergedPR: 14
-    openPR: 9
+    mergedPR: 15
+    openPR: 11
     closedIssue: 1
     openIssue: 2
-    commit: 14
+    commit: 18
   last60d:
-    since: 2026-10-03
-    release: 11
-    mergedPR: 26
-    openPR: 12
+    since: 2026-10-04
+    release: 12
+    mergedPR: 29
+    openPR: 13
     closedIssue: 3
-    openIssue: 6
-    commit: 28
+    openIssue: 7
+    commit: 32
   last90d:
-    since: 2026-09-03
+    since: 2026-09-04
     release: 13
-    mergedPR: 38
-    openPR: 17
+    mergedPR: 41
+    openPR: 18
     closedIssue: 3
-    openIssue: 9
-    commit: 46
+    openIssue: 10
+    commit: 50
   last180d:
-    since: 2026-06-05
-    release: 27
-    mergedPR: 136
-    openPR: 28
+    since: 2026-06-06
+    release: 28
+    mergedPR: 139
+    openPR: 29
     closedIssue: 9
-    openIssue: 17
-    commit: 143
+    openIssue: 18
+    commit: 147
   last360d:
-    since: 2025-12-07
-    release: 49
-    mergedPR: 286
-    openPR: 30
+    since: 2025-12-08
+    release: 50
+    mergedPR: 288
+    openPR: 31
     closedIssue: 34
-    openIssue: 32
-    commit: 281
+    openIssue: 33
+    commit: 285
   last720d:
-    since: 2024-12-12
-    release: 80
-    mergedPR: 477
-    openPR: 30
+    since: 2024-12-13
+    release: 81
+    mergedPR: 480
+    openPR: 31
     closedIssue: 99
-    openIssue: 32
-    commit: 547
+    openIssue: 33
+    commit: 551
 total:
-  release: 374
-  mergedPR: 1856
-  openPR: 30
+  release: 375
+  mergedPR: 1859
+  openPR: 31
   closedIssue: 1090
-  openIssue: 32
-  commit: 3244
+  openIssue: 33
+  commit: 3248
 ---
 path: /home/runner/.x-repo/github.com/jfrog/jfrog-cli
-collectedAt: 2026-12-02T20:12:33Z
+collectedAt: 2026-12-03T23:52:17Z
 loc:
   Go:
     code: 69209
@@ -591,4 +591,4 @@ checks:
       - 'Info:   0 out of   6 npmCommand dependencies pinned'
       - 'Info:   0 out of   4 containerImage dependencies pinned'
 ---
-{"id":466100579,"author":{"login":"IL-Automation","id":68326424,"node_id":"MDQ6VXNlcjY4MzI2NDI0","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAnGP4M4byCFj","tag_name":"v2.135.0","target_commitish":"50b2b7cc028d0928f71393121246cce38c405883","name":"2.135.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T08:16:20Z","updated_at":"2026-12-02T09:56:07Z","published_at":"2026-12-02T09:55:38Z","assets":[],"body":"## What changed in v2.135.0\n\n> Auto-generated from 5 repositories · 2026-12-02  \n> Comparing `v2.134.0` → `v2.135.0`\n\n> ℹ️  No changes in: gofrog, jfrog-cli-security\n\n### 🐛 Bug Fixes\n\n- **[build-info-go]** RTECO-2330 - Use resolved PackageId/AssemblyName as the dotnet build-info module ID [#437](https://github.com/jfrog/build-info-go/pull/437) (@reshmifrog)\n- **[build-info-go]** RTECO-2728 - Support PEP 621 dependencies in Poetry projects [#438](https://github.com/jfrog/build-info-go/pull/438) (@reshmifrog)\n- **[jfrog-cli]** RTECO-2728 - Support Poetry PEP 621 [project] dependencies in jf audit [#3768](https://github.com/jfrog/jfrog-cli/pull/3768) (@reshmifrog)\n- **[jfrog-cli-artifactory]** Allow .slnx in native nuget commands when nuget.exe >= 7.0.0 [#606](https://github.com/jfrog/jfrog-cli-artifactory/pull/606) (@SierraNL)\n\n### 🔧 Internal Changes\n\n- **[jfrog-cli-core]** RTECO-2746 - Bump Go to 1.27.4 [#1633](https://github.com/jfrog/jfrog-cli-core/pull/1633) (@hanochg)\n\n### 📦 Other Changes\n\n- **[jfrog-cli]** RTECO-0000 - Include build-info extractor changes in cross-repo release notes [`c17d9770f86a`](https://github.com/jfrog/jfrog-cli/commit/c17d9770f86a0bedbd6c4f3e13fe542b791738ec) (@Leela)\n- **[jfrog-cli]** RTECO-2330-dotnet build-info module ID from PackageId/AssemblyName [#3755](https://github.com/jfrog/jfrog-cli/pull/3755) (@reshmifrog)\n- **[jfrog-cli]** RTECO-2746 - Allowing fork PR checkout in the Cargo, Ruby and checksum workflows [#3779](https://github.com/jfrog/jfrog-cli/pull/3779) (@hanochg)\n- **[jfrog-cli]** RTECO-2746 - Adding access-token-verify feature [#3758](https://github.com/jfrog/jfrog-cli/pull/3758) (@hanochg)\n- **[jfrog-cli-core]** RTECO-2746 - Fixing log calls that pass format directives to Print-style functions [#1631](https://github.com/jfrog/jfrog-cli-core/pull/1631) (@hanochg)\n- **[jfrog-cli-core]** RTECO-2746 - Adding access token verify command [#1632](https://github.com/jfrog/jfrog-cli-core/pull/1632) (@hanochg)\n- **[jfrog-client-go]** RTECO-0000 - Use macos-15 for macOS test runners [#1412](https://github.com/jfrog/jfrog-client-go/pull/1412) (@hanochg)\n- **[jfrog-client-go]** RTECO-2746 - Adding access token verification support [#1406](https://github.com/jfrog/jfrog-client-go/pull/1406) (@hanochg)\n\n---\n\n### 📊 Summary\n\n| Repository | Changes |\n|---|---|\n| [jfrog-cli](https://github.com/jfrog/jfrog-cli) | 5 |\n| [jfrog-cli-core](https://github.com/jfrog/jfrog-cli-core) | 3 |\n| [build-info-go](https://github.com/jfrog/build-info-go) | 2 |\n| [jfrog-client-go](https://github.com/jfrog/jfrog-client-go) | 2 |\n| [jfrog-cli-artifactory](https://github.com/jfrog/jfrog-cli-artifactory) | 1 |\n| **Total** | **13** |\n\n### 🔗 Module Version Changes\n\n| Module | From | To |\n|---|---|---|\n| [build-info-go](https://github.com/jfrog/build-info-go) | `v1.13.1-0.20261123081207-c02cd6e0efe3` | `v1.13.1-0.20261130042843-2747fcc6778b` |\n| [jfrog-cli-artifactory](https://github.com/jfrog/jfrog-cli-artifactory) | `v0.8.1-0.20261123121052-aa01da19712d` | `v0.8.1-0.20261127093500-9bf9b0f718d2` |\n| [jfrog-cli-core](https://github.com/jfrog/jfrog-cli-core) | `v2.60.1-0.20261123081300-20b7e1881072` | `v2.60.1-0.20261201100631-949e1d31e6aa` |\n| [jfrog-client-go](https://github.com/jfrog/jfrog-client-go) | `v1.55.1-0.20261102081622-45c51cfca4f7` | `v1.55.1-0.20261201094025-f76c665c8a45` |\n","mentions_count":4}
+{"id":467887335,"author":{"login":"IL-Automation","id":68326424,"node_id":"MDQ6VXNlcjY4MzI2NDI0","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAnGP4M4b42Tn","tag_name":"v2.136.0","target_commitish":"11127749bb5f29392e679e30436e615ab7290139","name":"2.136.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-03T11:20:34Z","updated_at":"2026-12-03T14:45:38Z","published_at":"2026-12-03T14:45:09Z","assets":[],"body":"## What changed in v2.136.0\n\n> Auto-generated from 2 repositories · 2026-12-03  \n> Comparing `v2.135.0` → `v2.136.0`\n\n> ℹ️  No changes in: archiver, build-info-go, gofrog, jfrog-cli-application, jfrog-cli-artifactory, jfrog-cli-evidence, jfrog-cli-platform-services, jfrog-cli-security, jfrog-client-go\n\n### 🐛 Bug Fixes\n\n- **[jfrog-cli]** Fix ShellCheck SC2336 failure in darwin-sign-and-notarize.sh [#3784](https://github.com/jfrog/jfrog-cli/pull/3784) (@agrasth)\n\n### 📦 Other Changes\n\n- **[jfrog-cli]** Derive release-notes modules from go.mod instead of a hardcoded list [`46aaf550373a`](https://github.com/jfrog/jfrog-cli/commit/46aaf550373a65c397c4c202bc7d2719cba81340) (@Leela)\n- **[jfrog-cli-core]** JFMIG-156 - Omit rclass from the transfer-files Max Unique Snapshots/… [#1639](https://github.com/jfrog/jfrog-cli-core/pull/1639) (@shahiinn)\n\n---\n\n### 📊 Summary\n\n| Repository | Changes |\n|---|---|\n| [jfrog-cli](https://github.com/jfrog/jfrog-cli) | 2 |\n| [jfrog-cli-core](https://github.com/jfrog/jfrog-cli-core) | 1 |\n| **Total** | **3** |\n\n### 🔗 Module Version Changes\n\n| Module | From | To |\n|---|---|---|\n| [jfrog-cli-core](https://github.com/jfrog/jfrog-cli-core) | `v2.60.1-0.20261201100631-949e1d31e6aa` | `v2.60.1-0.20261203041525-cc8fd94b95b2` |\n","mentions_count":3}
