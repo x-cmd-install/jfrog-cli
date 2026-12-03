@@ -42,35 +42,35 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.135.0` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Latest**: `v2.136.0` (2026-12-03)
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 595 · **Forks**: 313 · **Open issues**: 1,122 · **Contributors**: 117
+- **Stars**: 595 · **Forks**: 313 · **Open issues**: 1,123 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 374 · **Merged PRs**: 1856 · **Open PRs**: 30 · **Closed issues**: 1090 · **Open issues**: 32 · **Commits**: 3244
+- **Releases**: 375 · **Merged PRs**: 1859 · **Open PRs**: 31 · **Closed issues**: 1090 · **Open issues**: 33 · **Commits**: 3248
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 6 | 14 | 9 | 1 | 2 | 14 |
-| last60d | 2026-10-03 | 11 | 26 | 12 | 3 | 6 | 28 |
-| 90d | 2026-09-03 | 13 | 38 | 17 | 3 | 9 | 46 |
-| last180d | 2026-06-05 | 27 | 136 | 28 | 9 | 17 | 143 |
-| 360d | 2025-12-07 | 49 | 286 | 30 | 34 | 32 | 281 |
-| last720d | 2024-12-12 | 80 | 477 | 30 | 99 | 32 | 547 |
+| 30d | 2026-11-03 | 6 | 15 | 11 | 1 | 2 | 18 |
+| last60d | 2026-10-04 | 12 | 29 | 13 | 3 | 7 | 32 |
+| 90d | 2026-09-04 | 13 | 41 | 18 | 3 | 10 | 50 |
+| last180d | 2026-06-06 | 28 | 139 | 29 | 9 | 18 | 147 |
+| 360d | 2025-12-08 | 50 | 288 | 31 | 34 | 33 | 285 |
+| last720d | 2024-12-13 | 81 | 480 | 31 | 99 | 33 | 551 |
 
 ## Distribution status
 
-Reported by **92** distros on [repology.org](https://repology.org/project/jfrog-cli). **4** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+Reported by **93** distros on [repology.org](https://repology.org/project/jfrog-cli). **3** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `2.135.0` | ✅ latest |
+| Homebrew | `2.135.0` | ⚠️ outdated |
 | Fedora rawhide | `2.134.0` | ⚠️ outdated |
 | Nix unstable | `2.131.0` | ⚠️ outdated |
 | Alpine edge | `2.45.0` | ⚠️ outdated |
@@ -85,4 +85,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:12:40Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:52:26Z._
