@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.136.0` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
@@ -51,30 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 375 · **Merged PRs**: 1859 · **Open PRs**: 31 · **Closed issues**: 1090 · **Open issues**: 33 · **Commits**: 3248
+- **Releases**: 375 · **Merged PRs**: 1860 · **Open PRs**: 31 · **Closed issues**: 1090 · **Open issues**: 33 · **Commits**: 3249
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 6 | 15 | 11 | 1 | 2 | 18 |
-| last60d | 2026-10-04 | 12 | 29 | 13 | 3 | 7 | 32 |
-| 90d | 2026-09-04 | 13 | 41 | 18 | 3 | 10 | 50 |
-| last180d | 2026-06-06 | 28 | 139 | 29 | 9 | 18 | 147 |
-| 360d | 2025-12-08 | 50 | 288 | 31 | 34 | 33 | 285 |
-| last720d | 2024-12-13 | 81 | 480 | 31 | 99 | 33 | 551 |
-
-## Distribution status
-
-Reported by **93** distros on [repology.org](https://repology.org/project/jfrog-cli). **3** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.135.0` | ⚠️ outdated |
-| Fedora rawhide | `2.134.0` | ⚠️ outdated |
-| Nix unstable | `2.131.0` | ⚠️ outdated |
-| Alpine edge | `2.45.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.134.0` | ⚠️ outdated |
+| 30d | 2026-11-04 | 5 | 16 | 11 | 1 | 2 | 19 |
+| last60d | 2026-10-05 | 12 | 30 | 13 | 3 | 7 | 33 |
+| 90d | 2026-09-05 | 13 | 42 | 18 | 3 | 10 | 51 |
+| last180d | 2026-06-07 | 28 | 140 | 29 | 9 | 18 | 148 |
+| 360d | 2025-12-09 | 50 | 286 | 31 | 34 | 33 | 286 |
+| last720d | 2024-12-14 | 81 | 481 | 31 | 99 | 33 | 552 |
 
 ## Improve this data
 
@@ -85,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T23:52:26Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T13:02:11Z._
