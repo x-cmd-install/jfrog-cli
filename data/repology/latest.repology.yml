@@ -2,35 +2,8 @@
   subrepo: devops
   binname: jfrog-cli
   visiblename: jfrog-cli
-  version: 2.115.0
-  origversion: 2.115.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.119.0
-  origversion: 2.119.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.118.0
-  origversion: 2.118.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.117.0
-  origversion: 2.117.0-1~ops2deb
+  version: 2.129.0
+  origversion: 2.129.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -134,22 +107,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: jfrog-cli
-  binnames:
-    - jfrog-cli
-    - jfrog-cli-debuginfo
-    - jfrog-cli-debugsource
-  visiblename: jfrog-cli
-  version: 2.133.0
-  origversion: 2.133.0-1.fc44
-  status: outdated
-  summary: CLI to automate access to JFrog products
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: jfrog-cli
   binnames:
@@ -160,6 +117,22 @@
   version: 2.87.0
   origversion: 2.87.0-3.fc44
   status: legacy
+  summary: CLI to automate access to JFrog products
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: jfrog-cli
+  binnames:
+    - jfrog-cli
+    - jfrog-cli-debuginfo
+    - jfrog-cli-debugsource
+  visiblename: jfrog-cli
+  version: 2.133.0
+  origversion: 2.133.0-1.fc44
+  status: outdated
   summary: CLI to automate access to JFrog products
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
@@ -213,6 +186,16 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
   categories:
     - Unspecified
+- repo: termux
+  srcname: jfrog-cli
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.136.0
+  origversion: null
+  status: newest
+  summary: A CLI for JFrog products
+  maintainers:
+    - termux@github
 - repo: gentoo
   srcname: dev-util/jfrog-cli
   visiblename: dev-util/jfrog-cli
@@ -318,9 +301,9 @@
 - repo: homebrew
   srcname: jfrog-cli
   visiblename: jfrog-cli
-  version: 2.135.0
+  version: 2.136.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Command-line interface for JFrog products
 - repo: homebrew
   srcname: jfrog-cli
@@ -346,185 +329,185 @@
     - MPL-2.0
   categories:
     - dev-util
-- repo: liguros_stable
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 1.54.1
-  origversion: null
-  status: legacy
-  summary: Command line utility foroperations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_stable
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.73.2
-  origversion: null
-  status: outdated
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_stable
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.54.0
-  origversion: null
-  status: legacy
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_stable
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.72.1
-  origversion: null
-  status: legacy
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_stable
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.72.3
-  origversion: null
-  status: legacy
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.72.1
-  origversion: null
-  status: legacy
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.72.3
-  origversion: null
-  status: legacy
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 1.54.1
-  origversion: null
-  status: legacy
-  summary: Command line utility foroperations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.73.2
-  origversion: null
-  status: outdated
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/jfrog-cli
-  visiblename: dev-util/jfrog-cli
-  version: 2.54.0
-  origversion: null
-  status: legacy
-  summary: Command line utility for operations on container images and image repositories
-  maintainers:
-    - zmedico@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - MIT
-    - MPL-2.0
-  categories:
-    - dev-util
 - repo: wakemeops
   subrepo: devops
   binname: jfrog-cli
   visiblename: jfrog-cli
-  version: 2.116.0
-  origversion: 2.116.0-1~ops2deb
-  status: legacy
+  version: 2.132.0
+  origversion: 2.132.0-1~ops2deb
+  status: outdated
   maintainers:
     - ops2deb@upciti.com
+- repo: liguros_stable
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 1.54.1
+  origversion: null
+  status: legacy
+  summary: Command line utility foroperations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_stable
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.73.2
+  origversion: null
+  status: outdated
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_stable
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.54.0
+  origversion: null
+  status: legacy
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_stable
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.72.1
+  origversion: null
+  status: legacy
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_stable
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.72.3
+  origversion: null
+  status: legacy
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.72.1
+  origversion: null
+  status: legacy
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.72.3
+  origversion: null
+  status: legacy
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 1.54.1
+  origversion: null
+  status: legacy
+  summary: Command line utility foroperations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.73.2
+  origversion: null
+  status: outdated
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/jfrog-cli
+  visiblename: dev-util/jfrog-cli
+  version: 2.54.0
+  origversion: null
+  status: legacy
+  summary: Command line utility for operations on container images and image repositories
+  maintainers:
+    - zmedico@gentoo.org
+  licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - MIT
+    - MPL-2.0
+  categories:
+    - dev-util
 - repo: liguros_develop
   srcname: dev-util/jfrog-cli
   visiblename: dev-util/jfrog-cli
@@ -650,25 +633,6 @@
   status: newest
   licenses:
     - Apache-2.0
-- repo: termux
-  srcname: jfrog-cli
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.135.0
-  origversion: null
-  status: outdated
-  summary: A CLI for JFrog products
-  maintainers:
-    - termux@github
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.132.0
-  origversion: 2.132.0-1~ops2deb
-  status: outdated
-  maintainers:
-    - ops2deb@upciti.com
 - repo: wakemeops
   subrepo: devops
   binname: jfrog-cli
@@ -684,15 +648,6 @@
   visiblename: jfrog-cli
   version: 2.130.0
   origversion: 2.130.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.129.0
-  origversion: 2.129.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -765,6 +720,51 @@
   visiblename: jfrog-cli
   version: 2.120.0
   origversion: 2.120.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.119.0
+  origversion: 2.119.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.118.0
+  origversion: 2.118.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.117.0
+  origversion: 2.117.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.116.0
+  origversion: 2.116.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.115.0
+  origversion: 2.115.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
