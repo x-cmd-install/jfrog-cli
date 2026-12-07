@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 15 | 11 | 1 | 2 | 19 |
-| last60d | 2026-10-07 | 10 | 29 | 13 | 3 | 7 | 33 |
-| 90d | 2026-09-07 | 13 | 40 | 17 | 3 | 10 | 51 |
-| last180d | 2026-06-09 | 28 | 139 | 29 | 9 | 18 | 148 |
-| 360d | 2025-12-11 | 49 | 282 | 31 | 34 | 33 | 286 |
-| last720d | 2024-12-16 | 81 | 481 | 31 | 99 | 33 | 552 |
+| 30d | 2026-11-07 | 5 | 15 | 11 | 1 | 2 | 15 |
+| last60d | 2026-10-08 | 10 | 29 | 12 | 3 | 7 | 31 |
+| 90d | 2026-09-08 | 12 | 37 | 17 | 3 | 10 | 43 |
+| last180d | 2026-06-10 | 28 | 137 | 29 | 9 | 18 | 141 |
+| 360d | 2025-12-12 | 49 | 279 | 31 | 34 | 33 | 281 |
+| last720d | 2024-12-17 | 81 | 481 | 31 | 97 | 33 | 552 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T05:55:24Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:21:46Z._
