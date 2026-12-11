@@ -14,11 +14,11 @@ x install jfrog-cli
 
 ## Code insight
 
-Total: **79,821** lines of code across **620** files in the top 5 languages.
+Total: **80,171** lines of code across **621** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 69,286 | 9,003 | 12,150 | 295 |
+| Go | 69,636 | 9,046 | 12,195 | 296 |
 | Json | 3,197 | 0 | 8 | 235 |
 | Sh | 2,188 | 308 | 386 | 29 |
 | Hcl | 1,694 | 240 | 384 | 39 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.137.0` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 596 · **Forks**: 313 · **Open issues**: 1,123 · **Contributors**: 117
+- **Stars**: 596 · **Forks**: 313 · **Open issues**: 1,124 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 376 · **Merged PRs**: 1862 · **Open PRs**: 31 · **Closed issues**: 1091 · **Open issues**: 32 · **Commits**: 3251
+- **Releases**: 376 · **Merged PRs**: 1863 · **Open PRs**: 30 · **Closed issues**: 1091 · **Open issues**: 33 · **Commits**: 3252
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 16 | 11 | 1 | 1 | 17 |
-| last60d | 2026-10-11 | 11 | 30 | 12 | 4 | 6 | 33 |
-| 90d | 2026-09-11 | 13 | 37 | 17 | 4 | 8 | 45 |
-| last180d | 2026-06-13 | 28 | 139 | 29 | 10 | 17 | 143 |
-| 360d | 2025-12-15 | 49 | 280 | 31 | 35 | 31 | 283 |
-| last720d | 2024-12-20 | 82 | 483 | 31 | 97 | 32 | 554 |
+| 30d | 2026-11-11 | 6 | 13 | 10 | 1 | 2 | 18 |
+| last60d | 2026-10-12 | 11 | 31 | 11 | 4 | 7 | 34 |
+| 90d | 2026-09-12 | 13 | 38 | 16 | 4 | 9 | 46 |
+| last180d | 2026-06-14 | 28 | 140 | 27 | 10 | 18 | 144 |
+| 360d | 2025-12-16 | 49 | 281 | 30 | 34 | 32 | 284 |
+| last720d | 2024-12-21 | 82 | 484 | 30 | 97 | 33 | 555 |
 
 ## Distribution status
 
@@ -85,4 +85,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:06:56Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:47:21Z._
