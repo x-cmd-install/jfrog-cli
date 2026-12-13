@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 597 · **Forks**: 313 · **Open issues**: 1,124 · **Contributors**: 117
+- **Stars**: 597 · **Forks**: 312 · **Open issues**: 1,124 · **Contributors**: 117
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 13 | 9 | 1 | 2 | 18 |
-| last60d | 2026-10-13 | 11 | 29 | 11 | 4 | 5 | 34 |
-| 90d | 2026-09-13 | 13 | 38 | 16 | 4 | 9 | 46 |
-| last180d | 2026-06-15 | 28 | 138 | 27 | 9 | 18 | 144 |
-| 360d | 2025-12-17 | 49 | 278 | 30 | 34 | 32 | 284 |
-| last720d | 2024-12-22 | 82 | 482 | 30 | 97 | 33 | 555 |
+| 30d | 2026-11-13 | 5 | 13 | 9 | 1 | 2 | 16 |
+| last60d | 2026-10-14 | 10 | 28 | 11 | 3 | 5 | 30 |
+| 90d | 2026-09-14 | 13 | 38 | 16 | 4 | 9 | 42 |
+| last180d | 2026-06-16 | 28 | 136 | 27 | 9 | 18 | 131 |
+| 360d | 2025-12-18 | 49 | 278 | 30 | 33 | 32 | 277 |
+| last720d | 2024-12-23 | 81 | 482 | 30 | 96 | 33 | 551 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:45:42Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:47:09Z._
