@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 376 · **Merged PRs**: 1863 · **Open PRs**: 30 · **Closed issues**: 1091 · **Open issues**: 33 · **Commits**: 3252
+- **Releases**: 376 · **Merged PRs**: 1863 · **Open PRs**: 31 · **Closed issues**: 1091 · **Open issues**: 33 · **Commits**: 3252
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 5 | 13 | 9 | 1 | 2 | 16 |
-| last60d | 2026-10-14 | 10 | 28 | 11 | 3 | 5 | 30 |
-| 90d | 2026-09-14 | 13 | 38 | 16 | 4 | 9 | 42 |
-| last180d | 2026-06-16 | 28 | 136 | 27 | 9 | 18 | 131 |
-| 360d | 2025-12-18 | 49 | 278 | 30 | 33 | 32 | 277 |
-| last720d | 2024-12-23 | 81 | 482 | 30 | 96 | 33 | 551 |
+| 30d | 2026-11-14 | 5 | 13 | 10 | 1 | 2 | 16 |
+| last60d | 2026-10-15 | 10 | 28 | 12 | 3 | 5 | 30 |
+| 90d | 2026-09-15 | 13 | 37 | 17 | 4 | 9 | 42 |
+| last180d | 2026-06-17 | 28 | 133 | 28 | 9 | 18 | 131 |
+| 360d | 2025-12-19 | 49 | 278 | 31 | 33 | 32 | 277 |
+| last720d | 2024-12-24 | 81 | 482 | 31 | 96 | 33 | 551 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:47:09Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:34:37Z._
