@@ -1,22 +1,10 @@
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.119.0
-  origversion: 2.119.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: nix_stable_24_05
-  srcname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.56.1
+- repo: scoop
+  subrepo: main
+  binname: jfrog
+  visiblename: jfrog
+  version: 2.137.0
   origversion: null
-  status: outdated
-  summary: Client for accessing to JFrog's Artifactory and Mission Control through their respective REST APIs
-  maintainers:
-    - detegr@rbx.email
-    - aidalgol+nixpkgs@fastmail.net
+  status: newest
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -59,9 +47,9 @@
 - repo: chocolatey
   binname: jfrog-cli
   visiblename: JFrog CLI V2
-  version: 2.136.0
+  version: 2.137.0
   origversion: null
-  status: outdated
+  status: newest
   summary: 'JFrog CLI provides a simple interface that automates access to JFrog products: JFrog Artifactory, JFrog Mission Control and JFrog Xray.'
 - repo: chromebrew
   srcname: jfrog
@@ -134,6 +122,15 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
   categories:
     - Unspecified
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.132.0
+  origversion: 2.132.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: fedora_44
   subrepo: updates
   srcname: jfrog-cli
@@ -151,22 +148,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: release
-  srcname: jfrog-cli
-  binnames:
-    - jfrog-cli
-    - jfrog-cli-debuginfo
-    - jfrog-cli-debugsource
-  visiblename: jfrog-cli
-  version: 2.124.0
-  origversion: 2.124.0-1.fc45
-  status: legacy
-  summary: CLI to automate access to JFrog products
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: updates
   srcname: jfrog-cli
   binnames:
@@ -177,6 +158,22 @@
   version: 2.134.0
   origversion: 2.134.0-1.fc45
   status: outdated
+  summary: CLI to automate access to JFrog products
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: jfrog-cli
+  binnames:
+    - jfrog-cli
+    - jfrog-cli-debuginfo
+    - jfrog-cli-debugsource
+  visiblename: jfrog-cli
+  version: 2.124.0
+  origversion: 2.124.0-1.fc45
+  status: legacy
   summary: CLI to automate access to JFrog products
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain AND MIT AND MPL-2.0 AND Unlicense
@@ -314,6 +311,16 @@
   origversion: null
   status: rolling
   summary: Command-line interface for JFrog products
+- repo: termux
+  srcname: jfrog-cli
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.137.0
+  origversion: null
+  status: newest
+  summary: A CLI for JFrog products
+  maintainers:
+    - termux@github
 - repo: liguros_stable
   srcname: dev-util/jfrog-cli
   visiblename: dev-util/jfrog-cli
@@ -518,6 +525,18 @@
     - MPL-2.0
   categories:
     - dev-util
+- repo: nix_stable_24_05
+  srcname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.56.1
+  origversion: null
+  status: outdated
+  summary: Client for accessing to JFrog's Artifactory and Mission Control through their respective REST APIs
+  maintainers:
+    - detegr@rbx.email
+    - aidalgol+nixpkgs@fastmail.net
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: jfrog-cli
   visiblename: jfrog-cli
@@ -605,25 +624,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
-  binname: jfrog
-  visiblename: jfrog
-  version: 2.137.0
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
-- repo: termux
-  srcname: jfrog-cli
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.137.0
-  origversion: null
-  status: newest
-  summary: A CLI for JFrog products
-  maintainers:
-    - termux@github
 - repo: wakemeops
   subrepo: devops
   binname: jfrog-cli
@@ -639,15 +639,6 @@
   visiblename: jfrog-cli
   version: 2.136.0
   origversion: 2.136.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: jfrog-cli
-  visiblename: jfrog-cli
-  version: 2.132.0
-  origversion: 2.132.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -747,6 +738,15 @@
   visiblename: jfrog-cli
   version: 2.120.0
   origversion: 2.120.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: jfrog-cli
+  visiblename: jfrog-cli
+  version: 2.119.0
+  origversion: 2.119.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
