@@ -14,11 +14,11 @@ x install jfrog-cli
 
 ## Code insight
 
-Total: **80,171** lines of code across **621** files in the top 5 languages.
+Total: **80,319** lines of code across **621** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 69,636 | 9,046 | 12,195 | 296 |
+| Go | 69,784 | 9,057 | 12,204 | 296 |
 | Json | 3,197 | 0 | 8 | 235 |
 | Sh | 2,188 | 308 | 386 | 29 |
 | Hcl | 1,694 | 240 | 384 | 39 |
@@ -43,38 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.137.0` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
-- **Stars**: 597 · **Forks**: 312 · **Open issues**: 1,125 · **Contributors**: 117
+- **Stars**: 597 · **Forks**: 312 · **Open issues**: 1,126 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 376 · **Merged PRs**: 1863 · **Open PRs**: 31 · **Closed issues**: 1092 · **Open issues**: 33 · **Commits**: 3252
+- **Releases**: 376 · **Merged PRs**: 1866 · **Open PRs**: 32 · **Closed issues**: 1092 · **Open issues**: 34 · **Commits**: 3255
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 13 | 10 | 1 | 3 | 16 |
-| last60d | 2026-10-16 | 10 | 28 | 12 | 3 | 6 | 30 |
-| 90d | 2026-09-16 | 13 | 37 | 17 | 4 | 10 | 42 |
-| last180d | 2026-06-18 | 27 | 132 | 26 | 9 | 19 | 131 |
-| 360d | 2025-12-20 | 49 | 278 | 31 | 34 | 32 | 277 |
-| last720d | 2024-12-25 | 81 | 480 | 31 | 97 | 33 | 551 |
-
-## Distribution status
-
-Reported by **93** distros on [repology.org](https://repology.org/project/jfrog-cli). **7** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.137.0` | ✅ latest |
-| Fedora rawhide | `2.136.0` | ⚠️ outdated |
-| Nix unstable | `2.131.0` | ⚠️ outdated |
-| Alpine edge | `2.45.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.136.0` | ⚠️ outdated |
+| 30d | 2026-11-16 | 5 | 15 | 11 | 1 | 3 | 19 |
+| last60d | 2026-10-17 | 10 | 31 | 13 | 3 | 7 | 33 |
+| 90d | 2026-09-17 | 13 | 39 | 18 | 4 | 11 | 45 |
+| last180d | 2026-06-19 | 27 | 132 | 27 | 9 | 20 | 134 |
+| 360d | 2025-12-21 | 49 | 281 | 32 | 34 | 33 | 280 |
+| last720d | 2024-12-26 | 81 | 480 | 32 | 97 | 34 | 554 |
 
 ## Improve this data
 
@@ -85,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:27:57Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:06:34Z._
