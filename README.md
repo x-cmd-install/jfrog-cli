@@ -14,11 +14,11 @@ x install jfrog-cli
 
 ## Code insight
 
-Total: **80,319** lines of code across **621** files in the top 5 languages.
+Total: **80,409** lines of code across **621** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 69,784 | 9,057 | 12,204 | 296 |
+| Go | 69,874 | 9,066 | 12,211 | 296 |
 | Json | 3,197 | 0 | 8 | 235 |
 | Sh | 2,188 | 308 | 386 | 29 |
 | Hcl | 1,694 | 240 | 384 | 39 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.138.0` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Latest**: `v2.138.1` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 377 · **Merged PRs**: 1866 · **Open PRs**: 32 · **Closed issues**: 1092 · **Open issues**: 36 · **Commits**: 3255
+- **Releases**: 378 · **Merged PRs**: 1869 · **Open PRs**: 31 · **Closed issues**: 1092 · **Open issues**: 36 · **Commits**: 3258
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 5 | 15 | 10 | 1 | 5 | 19 |
-| last60d | 2026-10-18 | 11 | 31 | 13 | 3 | 9 | 33 |
-| 90d | 2026-09-18 | 14 | 39 | 17 | 4 | 12 | 45 |
-| last180d | 2026-06-20 | 28 | 131 | 27 | 9 | 22 | 134 |
-| 360d | 2025-12-22 | 50 | 281 | 32 | 34 | 35 | 280 |
-| last720d | 2024-12-27 | 80 | 480 | 32 | 97 | 36 | 545 |
+| 30d | 2026-11-18 | 6 | 17 | 9 | 1 | 5 | 22 |
+| last60d | 2026-10-19 | 12 | 34 | 12 | 3 | 9 | 36 |
+| 90d | 2026-09-19 | 15 | 42 | 16 | 4 | 12 | 48 |
+| last180d | 2026-06-21 | 29 | 134 | 26 | 9 | 22 | 137 |
+| 360d | 2025-12-23 | 51 | 282 | 31 | 34 | 35 | 283 |
+| last720d | 2024-12-28 | 81 | 483 | 31 | 97 | 36 | 548 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:44:15Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:59:47Z._
