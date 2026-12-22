@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.138.1` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 378 · **Merged PRs**: 1869 · **Open PRs**: 32 · **Closed issues**: 1092 · **Open issues**: 36 · **Commits**: 3258
+- **Releases**: 378 · **Merged PRs**: 1870 · **Open PRs**: 33 · **Closed issues**: 1093 · **Open issues**: 35 · **Commits**: 3259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 6 | 15 | 10 | 1 | 5 | 20 |
-| last60d | 2026-10-22 | 12 | 32 | 13 | 3 | 8 | 35 |
-| 90d | 2026-09-22 | 15 | 40 | 16 | 4 | 12 | 45 |
-| last180d | 2026-06-24 | 29 | 129 | 27 | 8 | 22 | 130 |
-| 360d | 2025-12-26 | 51 | 280 | 32 | 34 | 35 | 281 |
-| last720d | 2024-12-31 | 81 | 482 | 32 | 96 | 36 | 546 |
+| 30d | 2026-11-22 | 6 | 16 | 11 | 1 | 5 | 21 |
+| last60d | 2026-10-23 | 11 | 33 | 14 | 3 | 8 | 36 |
+| 90d | 2026-09-23 | 15 | 41 | 17 | 4 | 12 | 46 |
+| last180d | 2026-06-25 | 29 | 129 | 28 | 7 | 22 | 131 |
+| 360d | 2025-12-27 | 51 | 281 | 33 | 34 | 35 | 282 |
+| last720d | 2025-01-01 | 81 | 483 | 33 | 97 | 35 | 547 |
 
 ## Distribution status
 
@@ -85,4 +85,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T04:02:21Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T05:39:31Z._
