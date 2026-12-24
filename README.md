@@ -51,18 +51,30 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 378 · **Merged PRs**: 1873 · **Open PRs**: 31 · **Closed issues**: 1093 · **Open issues**: 36 · **Commits**: 3262
+- **Releases**: 378 · **Merged PRs**: 1873 · **Open PRs**: 32 · **Closed issues**: 1094 · **Open issues**: 35 · **Commits**: 3262
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 19 | 9 | 1 | 6 | 24 |
-| last60d | 2026-10-24 | 11 | 36 | 12 | 3 | 9 | 39 |
-| 90d | 2026-09-24 | 15 | 44 | 15 | 4 | 13 | 49 |
-| last180d | 2026-06-26 | 29 | 130 | 26 | 7 | 23 | 134 |
-| 360d | 2025-12-28 | 51 | 284 | 31 | 34 | 36 | 285 |
-| last720d | 2025-01-02 | 81 | 486 | 31 | 96 | 36 | 550 |
+| 30d | 2026-11-24 | 6 | 19 | 9 | 1 | 6 | 24 |
+| last60d | 2026-10-25 | 11 | 36 | 14 | 2 | 9 | 39 |
+| 90d | 2026-09-25 | 15 | 44 | 16 | 4 | 13 | 49 |
+| last180d | 2026-06-27 | 27 | 130 | 28 | 7 | 23 | 134 |
+| 360d | 2025-12-29 | 51 | 283 | 32 | 35 | 35 | 285 |
+| last720d | 2025-01-03 | 81 | 486 | 32 | 96 | 35 | 550 |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/jfrog-cli). **9** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.138.1` | ✅ latest |
+| Fedora rawhide | `2.138.0` | ⚠️ outdated |
+| Nix unstable | `2.131.0` | ⚠️ outdated |
+| Alpine edge | `2.45.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.138.1` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +85,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:52:41Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:57:17Z._
