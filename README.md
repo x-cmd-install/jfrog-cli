@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 598 · **Forks**: 314 · **Open issues**: 1,131 · **Contributors**: 117
+- **Stars**: 599 · **Forks**: 314 · **Open issues**: 1,131 · **Contributors**: 117
 
 ## Totals (cumulative)
 
@@ -57,24 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 7 | 20 | 7 | 2 | 7 | 20 |
-| last60d | 2026-11-02 | 12 | 38 | 12 | 3 | 9 | 39 |
-| 90d | 2026-10-03 | 17 | 50 | 14 | 5 | 13 | 53 |
-| last180d | 2026-07-05 | 28 | 126 | 26 | 8 | 22 | 132 |
-| 360d | 2026-01-06 | 53 | 284 | 30 | 37 | 35 | 281 |
-| last720d | 2025-01-11 | 82 | 490 | 30 | 94 | 35 | 552 |
-
-## Distribution status
-
-Reported by **95** distros on [repology.org](https://repology.org/project/jfrog-cli). **6** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `2.138.0` | ⚠️ outdated |
-| Nix unstable | `2.131.0` | ⚠️ outdated |
-| Alpine edge | `2.45.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.139.0` | ⚠️ outdated |
+| 30d | 2026-12-03 | 6 | 17 | 6 | 1 | 7 | 20 |
+| last60d | 2026-11-03 | 11 | 36 | 12 | 3 | 8 | 39 |
+| 90d | 2026-10-04 | 17 | 50 | 14 | 5 | 13 | 53 |
+| last180d | 2026-07-06 | 28 | 126 | 25 | 8 | 22 | 132 |
+| 360d | 2026-01-07 | 53 | 281 | 30 | 37 | 35 | 281 |
+| last720d | 2025-01-12 | 82 | 490 | 30 | 93 | 35 | 552 |
 
 ## Improve this data
 
@@ -85,4 +73,4 @@ Install metadata for jfrog-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:28:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:56:15Z._
